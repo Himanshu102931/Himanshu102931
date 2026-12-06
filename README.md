@@ -49,9 +49,9 @@ I'm Himanshu, a BTech CSE / AIML student building practical software for the web
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/Himanshu102931/OS">OS</a></h4>
-      <p>Interactive desktop interface and multi-window workspace in the browser.</p>
-      <p><code>TypeScript</code> · <a href="https://os-snowy-delta.vercel.app">Demo</a> · <a href="https://github.com/Himanshu102931/OS">Repository</a></p>
+      <h4><a href="https://github.com/Himanshu102931/PlacementOS-2">PlacementOS 2.0</a></h4>
+      <p>Local-first CS learning platform with a structured curriculum, interactive lessons and spaced revision.</p>
+      <p><code>TypeScript</code> · <a href="https://github.com/Himanshu102931/PlacementOS-2">Repository</a></p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Himanshu102931/cloud-file-storage">Cloud File Storage</a></h4>
@@ -67,7 +67,7 @@ I'm Himanshu, a BTech CSE / AIML student building practical software for the web
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Himanshu102931/limecraft">Limecraft</a></h4>
-      <p>Voxel world experiment running in the browser.</p>
+      <p>Business website for a creative collective, built with Next.js and Sanity.</p>
       <p><code>TypeScript</code> · <a href="https://github.com/Himanshu102931/limecraft">Repository</a></p>
     </td>
   </tr>
